@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome shield with evenOdd keyhole cutout for themed Android icons -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M54,26 L77,34.5 L77,52.5 C77,67.5 67.2,78.6 54,83.2 C40.8,78.6 31,67.5 31,52.5 L31,34.5 Z M54,44.5 A6.2,6.2 0 1,0 54,56.9 A6.2,6.2 0 1,0 54,44.5 Z M51.1,55.2 L56.9,55.2 L58.4,67.2 C58.5,68.1 57.8,68.8 56.9,68.8 L51.1,68.8 C50.2,68.8 49.5,68.1 49.6,67.2 Z" />
+</vector>

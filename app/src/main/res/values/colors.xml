@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_page">#F4F7F5</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="border_subtle">#D8E3DC</color>
+
+    <color name="green_primary">#1B5E20</color>
+    <color name="green_primary_dark">#124116</color>
+    <color name="green_ring">#2E7D32</color>
+    <color name="green_soft">#E6F3E8</color>
+    <color name="green_soft_pressed">#D1E8D5</color>
+
+    <color name="seal_inactive_bg">#FFFFFF</color>
+    <color name="seal_inactive_border">#C2D1C6</color>
+    <color name="seal_unavailable_bg">#F5EDED</color>
+    <color name="seal_unavailable_border">#D9B4B4</color>
+
+    <color name="text_primary">#18241C</color>
+    <color name="text_secondary">#54685B</color>
+    <color name="text_on_green">#FFFFFF</color>
+    <color name="text_on_green_muted">#D8EEDB</color>
+
+    <color name="error_bg">#FDECEC</color>
+    <color name="error_border">#E5A9A9</color>
+    <color name="error_text">#9B1C1C</color>
+
+    <color name="disabled_bg">#A3B5A8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

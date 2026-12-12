@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gatekeeper</string>
+    <string name="subtitle_login">Sensor-Based Authentication</string>
+    <string name="demo_mode_label">Demo Mode</string>
+    <string name="password_label">Access Password</string>
+    <string name="password_hint">Enter 4 digits</string>
+    <string name="login_button">Sign In</string>
+    <string name="seals_section_title">Security Seals (tap a seal for a hint)</string>
+
+    <string name="cd_app_logo">Gatekeeper App Logo</string>
+    <string name="cd_voice_button">Start voice recognition</string>
+    <string name="cd_success_icon">Access Granted</string>
+
+    <!-- Generic security errors (never reveal which condition failed) -->
+    <string name="error_generic_denied">Access denied. Not all security conditions were met.</string>
+    <string name="error_locked_format">Temporarily locked. Try again in %1$d seconds.</string>
+
+    <!-- Speech recognition -->
+    <string name="voice_prompt">Say the secret word</string>
+    <string name="voice_no_recognizer">No speech recognition service is available on this device.</string>
+    <string name="voice_action_speak">Speak Now</string>
+
+    <!-- Seal titles -->
+    <string name="seal_title_password">Mirror Time</string>
+    <string name="seal_title_charging">Charging</string>
+    <string name="seal_title_vibrate">Vibrate Mode</string>
+    <string name="seal_title_app">Required App</string>
+    <string name="seal_title_steering">Steering Wheel</string>
+    <string name="seal_title_message">Secret Message</string>
+    <string name="seal_title_voice">Voice Word</string>
+    <string name="seal_title_decibel">Decibel Meter</string>
+
+    <!-- Seal hints (shown on tap) -->
+    <string name="hint_password">Enter the current 24-hour time (HHmm) backwards (for example, 14:36 -> 6341). The previous minute is also accepted.</string>
+    <string name="hint_charging">Connect the phone to a charger (cable or wireless) when pressing Sign In.</string>
+    <string name="hint_vibrate">Switch the phone ringer to Vibrate mode only.</string>
+    <string name="hint_app">The app \"%1$s\" must be installed on this device when pressing Sign In.</string>
+    <string name="hint_steering">Tilt the phone like a steering wheel: left, right, then left again — holding each side for about 0.4 seconds. Valid for 90 seconds.</string>
+    <string name="hint_message">Receive an incoming message (SMS, WhatsApp, etc.) from contact \"Test\" containing the code word \"papaya\" while the app is open. Requires Notification Access. Valid for 90 seconds.</string>
+    <string name="message_action_grant_access">Enable Access</string>
+    <string name="hint_voice">Tap the microphone button and say \"watermelon\" in English. Valid for 90 seconds.</string>
+    <string name="hint_decibel">Keep ambient sound above %1$.0f dB continuously for %2$.1f seconds (speak loudly, clap, or play sound near the microphone). Requires Microphone permission. Valid for 90 seconds.</string>
+    <string name="decibel_action_grant_permission">Grant Mic</string>
+    <string name="hint_dialog_close">Close</string>
+
+    <!-- Live values -->
+    <string name="val_sensor_missing">No Sensor</string>
+    <string name="val_voice_missing">No Recognizer</string>
+    <string name="val_charging_yes">Charging</string>
+    <string name="val_charging_no">Unplugged</string>
+    <string name="val_vibrate_yes">Vibrate</string>
+    <string name="val_vibrate_no">Not Vibrate</string>
+    <string name="val_password_empty">----</string>
+    <string name="val_password_entered">%1$s</string>
+    <string name="val_app_installed">%1$s ✓</string>
+    <string name="val_app_missing">No %1$s</string>
+    <string name="val_steering_format">%1$s (%2$.1f)\n%3$d/3</string>
+    <string name="val_tilt_left">Left</string>
+    <string name="val_tilt_right">Right</string>
+    <string name="val_tilt_center">Level</string>
+    <string name="val_permission_missing">No Permission</string>
+    <string name="val_message_waiting">Waiting…</string>
+    <string name="val_message_received">%1$s: %2$s</string>
+    <string name="val_voice_none">Not heard</string>
+    <string name="val_decibel_waiting">-- dB</string>
+    <string name="val_decibel_live">%1$.0f dB</string>
+    <string name="val_decibel_holding">%1$.0f dB (%2$.1f/%3$.1fs)</string>
+    <string name="val_ttl_seconds">%1$ds</string>
+
+    <!-- Success Screen -->
+    <string name="success_title">Access Granted</string>
+    <string name="success_subtitle">All eight security conditions have been verified. Welcome to Gatekeeper.</string>
+    <string name="success_time_format">Signed in at: %1$s</string>
+    <string name="success_logout">Sign Out &amp; Lock</string>
+</resources>
